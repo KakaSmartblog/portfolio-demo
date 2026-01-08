@@ -1,0 +1,404 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'segoe UL, sans-serif';
+    background: black;
+}
+
+header{
+    background-color:rgb(153, 13, 13);
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+
+
+.nav-links a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+    background:;
+    
+}
+
+.nav-links a:hover{
+    color: rgb(64, 13, 153);
+
+}
+
+.menu-toggle{
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* for mobile responsiveness*/
+
+@media(max-width:768px){
+    .nav-links{
+        position:absolute;
+        top: 60px;
+        right: 0;
+        background: brown;
+        flex-direction: column;
+        width: 100px;
+        display: none;
+        padding: 1rem;
+        z-index: 999;
+        list-style-type: none;
+        text-align: right;
+        
+    }
+
+    .nav-links.active {
+        display: flex; /* show when 'active' */
+    }
+
+    .menu-toggle{
+        display: block; /* show toggle */
+        
+    }
+}
+
+/*desktop veiw*/
+
+@media(min-width: 769px){
+    .nav-links{
+        display: flex !important; /* force flex on desktop */
+        position: static;
+        background: none;
+        width: auto;
+        padding: 0;
+        flex-direction: row; /* horizontal layout */
+        list-style-type: none;
+        gap: 1.5rem;
+
+    }
+
+    .menu-toggle{
+        display: none; /* hide toggle on desktop */
+
+    }
+}
+
+/* ABOUT AND PICTURE*/
+.about-section{
+    display: grid;
+    grid-template-columns: 1fr; /* single  colum on mobile */
+    gap: 0rem;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    margin-bottom: 40px;
+}
+
+.about-picture img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px grey;
+    object-fit: cover;
+    box-shadow: 0 4px 10px grey;
+}
+
+/* mobile veiw about */
+@media(max-width:991px){
+    .about-picture img{
+        max-height: 400px;
+        width: 300px;
+        object-fit: cover;
+        display: block;
+        align-items: center;
+        margin-left: 15px;
+    }
+
+}
+
+
+/* desktop view */
+@media(min-width: 992px){
+    .about-section{
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        max-width: 100%;
+        padding-left: 0;
+
+    }
+
+    .about-picture{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        margin-left: 20px;
+        display: block;
+         flex: 1;
+        max-width: 400px;
+        padding-left: 60px;
+    }
+}
+
+.about-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+    font-family: 'segoeUl Ul', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+    line-height: 1.6;
+}
+
+.about-container h3{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color:#fff;
+    font-weight: 700;
+
+}
+
+.about-container p{
+    font-size: 1.1rem;
+    max-width: 600px;
+    color: #fff;
+
+}
+
+@media(min-width: 992px){
+    .about-text{
+        padding-left: 0;
+        margin-left: 0;
+    }
+}
+
+
+/* gif */
+.about-container{
+    background-image: url('loop geometry GIF by rorysimms.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+
+/* project stylling */
+
+.project-section{
+    width: 10vn;
+    background-color: #fff;
+    position: relative;
+    margin-left: -50vn;
+    margin-right: -50vn;
+    padding: 1rem 1rem;
+    margin-top: 3rem;
+    color: brown;
+    border-radius: 8px;
+    display: block;
+}
+
+.project-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-top: 2rem;
+}
+
+.project-card{
+    background-color: brown;
+    border-radius: 8px;
+    box-shadow: 0 0 10px grey;
+    overflow: hidden;
+}
+
+.project-image img{
+    width: 100%;
+    height: auto;
+    display: block;
+
+}
+
+.project-info{
+    padding: 1rem;
+}
+
+.project-info h3{
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.project-info p{
+    font-size: 0.9rem;
+    color: #fff;
+}
+
+@media(min-width:768px){
+    .project-wrapper{
+        flex-direction: row;
+        justify-content: center;
+        gap: 3rem;
+        flex-wrap: wrap;
+        
+    }
+
+    .project-card{
+        flex: 1;
+        max-width: 30%;
+        min-width: 5px;
+    }
+}
+
+.project-head h4{
+    color: #fff;
+
+
+}
+span{
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+/* CONTACT STYLLING */
+
+.contact-section{
+    background: ;
+    padding: 2rem 1rem;
+    width: 100%;
+    color: brown;
+    
+
+}
+
+.contact-container{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 1000%;
+    width: 100%;
+}
+
+.contact-social ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+.contact-social li{
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-form textarea{
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    margin-top: 10px;
+    resize: vertical;
+}
+
+.contact-form button{
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: brown;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* desktop view */
+
+@media(min-width: 1000px){
+    .contact-container{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        align-items: flex-end;
+    }
+
+    .contact-social, .contact-form{
+        width: 48%;
+    }
+    
+}
+
+.new-gif{
+    background-image: url('animation triangles GIF by Spiritform.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 350px;
+    background-position: right center;
+}
+
+@media(min-width:768px){
+    .new-gif{
+        background-size: cover;
+        height: 40vh;
+        width: 90vh;
+        background-position: right ;
+    }
+}
+
+.footer{
+   display: none;
+
+}
+@media(max-width:768px){
+    .footer{
+        display: block;
+        background-color: brown;
+        color: #fff;
+        padding: 1rem 0;
+        text-align: center;
+        font: 'segoe UI', sans-serif;
+        font-size: 0.9rem;
+        position:relative;
+    }
+    .footer .marquee{
+        letter-spacing: 1px;
+        font-weight: 500;
+    }
+}
+
+.contact-social a{
+    text-decoration: none;
+    color: #fff;
+}
+
+@media(min-width: 768px;){
+    .us{
+        padding-bottom: 20px;
+    }
+}
+
+.fa-facebook{
+    font-size: 100px;
+    color: blue;
+}
